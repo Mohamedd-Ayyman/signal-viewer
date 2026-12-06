@@ -1,4 +1,4 @@
-"""Headless checks of the Task 1 requirements.  QT_QPA_PLATFORM=offscreen python -m pytest tests"""
+"""Headless checks of every requirement.  QT_QPA_PLATFORM=offscreen python -m pytest tests"""
 import os
 import sys
 
